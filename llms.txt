@@ -1,0 +1,17 @@
+# Phil Huang (pichuang)
+
+> Taipei-based Microsoft engineer working on Azure infrastructure, networking and SRE, with a current focus on AI agents for cloud operations. CNCF Ambassador and part of Cloud Native Taiwan User Group.
+
+## Links
+
+- [GitHub profile](https://github.com/pichuang)
+- [Blog](https://blog.blackair.io)
+- [Structured profile facts](https://github.com/pichuang/pichuang/blob/master/AGENTS.md)
+
+## Repositories
+
+- [azure-sre-agent-ops-kit](https://github.com/pichuang/azure-sre-agent-ops-kit): runbooks, queries and tools for an AI SRE agent on Azure
+- [azure-sre-skills](https://github.com/pichuang/azure-sre-skills): read-only Azure SRE skills for GitHub Copilot
+- [azure-network-measurement](https://github.com/pichuang/azure-network-measurement): tools for measuring latency, throughput, paths and packet loss on Azure
+- [FerryWinget](https://github.com/pichuang/FerryWinget): internal winget mirror for air-gapped Windows
+- [debug-container](https://github.com/pichuang/debug-container): an administrator's shell as a container

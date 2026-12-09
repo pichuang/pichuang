@@ -1,4 +1,5 @@
-# 每天產生一次 GitHub 統計 SVG（含 private repo 與 private contributions），commit 回本 repo。
+# 每天產生 GitHub 統計 SVG（含 private repo 與 private contributions），commit 回本 repo。
+# 產出兩張：github-metrics.svg（淺色）、github-metrics-dark.svg（深色，README 依明暗模式切換）
 # 需要 repo secret：METRICS_TOKEN（classic PAT，scope：repo、read:user）
 name: Metrics
 
@@ -18,12 +19,32 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
-      - uses: lowlighter/metrics@latest
+      - name: Light
+        uses: lowlighter/metrics@latest
         with:
+          filename: github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           committer_branch: master
-          filename: github-metrics.svg
+          user: pichuang
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Taipei
+          repositories_affiliations: owner, collaborator, organization_member
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_ignored: html, css
+
+      - name: Dark
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics-dark.svg
+          extras_css: "svg{color:#9198a1} h1,h2,h3,.label{color:#4493f8} .field svg{fill:#9198a1} small{color:#9198a1}"
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          committer_branch: master
           user: pichuang
           template: classic
           base: header, activity, community, repositories, metadata
