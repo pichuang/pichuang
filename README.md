@@ -20,7 +20,6 @@ I'm Phil Huang, a Senior Cloud Solution Architect at Microsoft, based in Taipei,
 - [azure-network-measurement](https://github.com/pichuang/azure-network-measurement): tools for measuring latency, throughput, paths and packet loss on Azure or any Linux network
 - [pingpongman](https://github.com/pichuang/pingpongman): single-file PowerShell ICMP, TCP, HTTP and HTTPS monitor, adapted from upa/deadman
 - [azure-sre-skills](https://github.com/pichuang/azure-sre-skills): read-only Azure SRE skills for GitHub Copilot, for routine checks and incident triage
-- [azure-sre-agent-ops-kit](https://github.com/pichuang/azure-sre-agent-ops-kit): runbooks, queries and tools for an AI SRE agent on Azure
 - [debug-container](https://github.com/pichuang/debug-container): an interactive shell with `ping`, `dig`, `mtr` and `tcpdump` for container, Kubernetes and host networking
 
-Blog: [blog.blackair.io](https://blog.blackair.io)
+Blog: [blog.pichuang.com.tw](https://blog.pichuang.com.tw)
