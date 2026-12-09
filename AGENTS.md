@@ -18,7 +18,7 @@ Structured facts about this GitHub profile, for AI agents and tools. The human-f
 - Networking
 - Kubernetes and cloud native
 - Linux
-- AI-driven SRE: agents for routine checks and incident triage (GitHub Copilot, Claude Code)
+- AI-driven SRE: agents for routine checks and incident triage (GitHub Copilot)
 
 ## Notable repositories
 

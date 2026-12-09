@@ -9,7 +9,6 @@ I'm Phil Huang, a Microsoft engineer based in Taipei. I enjoy open source, netwo
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
 ![CNCF](https://img.shields.io/badge/CNCF_Ambassador-231F20?style=flat-square&logo=cncf&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 
 **Recent work**
 
