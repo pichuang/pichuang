@@ -8,7 +8,7 @@ Structured facts about this GitHub profile, for AI agents and tools. The human-f
 - GitHub: pichuang
 - Location: Taipei, Taiwan
 - Employer: Microsoft
-- Community: CNCF Ambassador; Cloud Native Taiwan User Group
+- Community: former CNCF Ambassador (two terms); Cloud Native Taiwan User Group
 - Blog: https://blog.blackair.io
 - Languages: Traditional Chinese, English
 

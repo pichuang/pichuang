@@ -1,13 +1,13 @@
 ### Hi there 👋
 
-I'm Phil Huang, a Microsoft engineer based in Taipei. I enjoy open source, networking, Kubernetes and Linux, and these days I'm working on AI-driven SRE: letting agents handle the routine checks and incident triage in cloud operations. I'm also a CNCF Ambassador and part of Cloud Native Taiwan User Group.
+I'm Phil Huang, a Microsoft engineer based in Taipei. I enjoy open source, networking, Kubernetes and Linux, and these days I'm working on AI-driven SRE: letting agents handle the routine checks and incident triage in cloud operations. I served two terms as a CNCF Ambassador and I'm part of Cloud Native Taiwan User Group.
 
 ![Open Source](https://img.shields.io/badge/Open_Source-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white)
 ![Networking](https://img.shields.io/badge/Networking-1F6FEB?style=flat-square)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
-![CNCF](https://img.shields.io/badge/CNCF_Ambassador-231F20?style=flat-square&logo=cncf&logoColor=white)
+![CNCF](https://img.shields.io/badge/Ex--CNCF_Ambassador-231F20?style=flat-square&logo=cncf&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 
 **Recent work**
