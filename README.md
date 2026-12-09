@@ -3,6 +3,9 @@
   <img alt="Phil Huang's GitHub metrics, including private contributions" src="github-metrics.svg">
 </picture>
 
+[![GitHub stars](https://img.shields.io/github/stars/pichuang?affiliations=OWNER&style=flat-square&label=Stars)](https://github.com/pichuang?tab=repositories&sort=stargazers)
+[![GitHub followers](https://img.shields.io/github/followers/pichuang?style=flat-square&label=Followers)](https://github.com/pichuang?tab=followers)
+
 ### Hi there 👋
 
 I'm Phil Huang, a Senior Cloud Solution Architect at Microsoft, based in Taipei, Taiwan. I enjoy open source, networking, Kubernetes and Linux, and these days I'm working on AI-driven SRE: letting agents handle the routine checks and incident triage in cloud operations. I served two terms as a CNCF Ambassador and I'm part of Cloud Native Taiwan User Group.

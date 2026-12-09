@@ -1,5 +1,7 @@
 # 每天產生 GitHub 統計 SVG（含 private repo 與 private contributions），commit 回本 repo。
 # 產出兩張：github-metrics.svg（淺色）、github-metrics-dark.svg（深色，README 依明暗模式切換）
+# Repositories 區塊不顯示：metrics 分頁只抓第一批 repo，stars/forks 會少算，改用 README 的 shields 徽章
+# repositories_batch 25：一次 100 個的 GraphQL 查詢會逾時（HTTP 502）
 # 需要 repo secret：METRICS_TOKEN（classic PAT，scope：repo、read:user）
 name: Metrics
 
@@ -28,10 +30,9 @@ jobs:
           committer_branch: master
           user: pichuang
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, activity, community, metadata
           config_timezone: Asia/Taipei
           repositories_affiliations: owner
-          repositories: 200
           repositories_batch: 25
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
@@ -49,10 +50,9 @@ jobs:
           committer_branch: master
           user: pichuang
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, activity, community, metadata
           config_timezone: Asia/Taipei
           repositories_affiliations: owner
-          repositories: 200
           repositories_batch: 25
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
