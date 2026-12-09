@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-![Phil's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pichuang&show_icons=true&theme=radical)
+![Phil's GitHub Metrics](/github-metrics.svg)
 
 - 🔭 I’m currently working on Microsoft
 - 🌱 I’m currently learning Azure

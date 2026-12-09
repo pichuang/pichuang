@@ -1,0 +1,36 @@
+# 每天產生一次 GitHub 統計 SVG（含 private repo 與 private contributions），commit 回本 repo。
+# 需要 repo secret：METRICS_TOKEN（classic PAT，scope：repo、read:user）
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 16 * * *" # 台北時間每天 00:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metrics
+  cancel-in-progress: true
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          committer_branch: master
+          filename: github-metrics.svg
+          user: pichuang
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Taipei
+          repositories_affiliations: owner, collaborator, organization_member
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_ignored: html, css
