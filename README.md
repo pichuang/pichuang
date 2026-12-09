@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-metrics-dark.svg">
+  <img alt="Phil Huang's GitHub metrics, including private contributions" src="github-metrics.svg">
+</picture>
+
 ### Hi there 👋
 
 I'm Phil Huang, a Senior Cloud Solution Architect at Microsoft, based in Taipei, Taiwan. I enjoy open source, networking, Kubernetes and Linux, and these days I'm working on AI-driven SRE: letting agents handle the routine checks and incident triage in cloud operations. I served two terms as a CNCF Ambassador and I'm part of Cloud Native Taiwan User Group.
@@ -19,8 +24,3 @@ I'm Phil Huang, a Senior Cloud Solution Architect at Microsoft, based in Taipei,
 - [debug-container](https://github.com/pichuang/debug-container): an interactive shell with `ping`, `dig`, `mtr` and `tcpdump` for container, Kubernetes and host networking
 
 Blog: [blog.blackair.io](https://blog.blackair.io)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-metrics-dark.svg">
-  <img alt="Phil Huang's GitHub metrics, including private contributions" src="github-metrics.svg">
-</picture>
