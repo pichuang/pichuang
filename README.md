@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Phil Huang, a Microsoft engineer based in Taipei. I enjoy open source, networking, Kubernetes and Linux, and these days I'm working on AI-driven SRE: letting agents handle the routine checks and incident triage in cloud operations. I served two terms as a CNCF Ambassador and I'm part of Cloud Native Taiwan User Group.
+I'm Phil Huang, a Senior Cloud Solution Architect at Microsoft, based in Taipei, Taiwan. I enjoy open source, networking, Kubernetes and Linux, and these days I'm working on AI-driven SRE: letting agents handle the routine checks and incident triage in cloud operations. I served two terms as a CNCF Ambassador and I'm part of Cloud Native Taiwan User Group.
 
 ![Open Source](https://img.shields.io/badge/Open_Source-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white)
 ![Networking](https://img.shields.io/badge/Networking-1F6FEB?style=flat-square)

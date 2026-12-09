@@ -1,6 +1,6 @@
 # Phil Huang (pichuang)
 
-> Taipei-based Microsoft engineer who enjoys open source, networking, Kubernetes and Linux, currently working on AI-driven SRE: agents that handle routine checks and incident triage in cloud operations. Former CNCF Ambassador (two terms) and part of Cloud Native Taiwan User Group.
+> Senior Cloud Solution Architect at Microsoft, based in Taipei, Taiwan. Enjoys open source, networking, Kubernetes and Linux, currently working on AI-driven SRE: agents that handle routine checks and incident triage in cloud operations. Former CNCF Ambassador (two terms) and part of Cloud Native Taiwan User Group.
 
 ## Links
 
